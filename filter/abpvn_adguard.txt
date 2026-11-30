@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261129072113536
+! Version: 20261130095922619
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List | AdGuard
-! Last modified: 29 Nov 2026 07:21:13 UTC+7
-! Diff-Path: patches/20261129072113536.patch#abpvn_adguard
+! Last modified: 30 Nov 2026 09:59:22 UTC+7
+! Diff-Path: patches/20261130095922619.patch#abpvn_adguard
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -48,7 +48,7 @@
 /disable-devtool.min.js$script
 /full-page-script.js$script
 /giadinhonline.vn/files/qc/*
-/i.imgur.com/*.gif$domain=ww6.motphimy.com|listnhacai88.com|rakhoizbk.cc
+/i.imgur.com/*.gif$domain=ww6.motphimy.com|listnhacai88.com|rakhoizaj.cc
 /lv/esnk/*$script,domain=~lxmanga.top
 /newchill/*gif$image
 /player/jwplayer-*/vast.js$script
@@ -99,7 +99,7 @@
 ||cdn-data.gtvplus.vn/banners/$image,domain=gametv.vn
 ||cdn.giavang.org/images/ads/$image,domain=giavang.org
 ||cdn.lfastcdn.com/2026/04/dzzmi8.gif$image
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizbk.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizaj.cc
 ||cdn.monkeydarchive.com/images/banner/$image,domain=monkeyd.net.vn
 ||cdn.upanhlaylink.com^*.gif$image,domain=onflix.lat
 ||cdn.webhoctienganh.com/asset/home/img/banner/$image,domain=webhoctienganh.com
@@ -111,9 +111,9 @@
 ||chophim.fit/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
 ||chotlo3s.com^*gif
 ||client.rigelink.com/delivery/$xmlhttprequest
-||coiphim.art/client_assets/js/dataview/adsview.js$script,~third-party
-||coiphim.art/client_assets/js/minijumb.js$script,~third-party
-||coiphim.art^*.gif$image
+||coiphim.homes/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.homes/client_assets/js/minijumb.js$script,~third-party
+||coiphim.homes^*.gif$image
 ||content.accesstrade.vn/evidence_add_lost/2026/img/upload/1782901020_add_lost_add_lost_tmpkr5r8ybs.png$image
 ||danketoan.com/banner/
 ||doctruyenqq.net/*banner$image
@@ -123,7 +123,7 @@
 ||film4k.pl^*.gif$image,~third-party
 ||forum.idichvuseo.com/images/quang-cao
 ||fundingchoicesmessages.google.com^$third-party
-||ghienphim.blog^*.gif$image,domain=coiphim.art
+||ghienphim.blog^*.gif$image,domain=coiphim.homes
 ||ghienphimz.ink/client_assets/js/minijumb.js
 ||ghienphimz.ink^*.gif$image
 ||ght.kernh41.com^$script,third-party
@@ -234,7 +234,7 @@
 ||wikicv.org/static/js/adx/$script
 ||ww6.motphimy.com/2s.m3u8
 ||ww6.motphimy.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=ww6.motphimy.com
-||www.bongdalu822.com^*.gif
+||www.bongdalu823.com^*.gif
 ||www.clbgamesvn.com/diendan/popup/popup.js$script,~third-party
 ||www.iosviet.com^$csp=script-src 'self' 'unsafe-inline' http: https:
 ||xahoingaynay.com.vn/upload/$image
@@ -705,11 +705,11 @@ chuoichientvplus.com##.cct-sponsor-strip
 coinphoton.com##.header-fix-ads
 coinphoton.com##.lepopup-popup-container
 coinphoton.com##.lepopup-popup-overlay
-coiphim.art##li.special.parent
-coiphim.art,ghienphimz.ink##.ad-floater
-coiphim.art,ghienphimz.ink##.popunder-link
-coiphim.art,ghienphimz.ink##.promotion-popup
-coiphim.art,ghienphimz.ink,subnhanh.plus##.video-ad-layer
+coiphim.homes##li.special.parent
+coiphim.homes,ghienphimz.ink##.ad-floater
+coiphim.homes,ghienphimz.ink##.popunder-link
+coiphim.homes,ghienphimz.ink##.promotion-popup
+coiphim.homes,ghienphimz.ink,subnhanh.plus##.video-ad-layer
 colatv45.live###catfish-ad
 colatv45.live##.blv-follow-btn
 colatv45.live##.btn-primary.btn
@@ -820,7 +820,7 @@ ketqua16.net##.col-sm-10.kqcenter
 ketqua16.net##.kqbackground.vien ~ a[target="_blank"]
 ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,ww6.motphimy.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
 kienthuc.net.vn##.sponsor-zone
-kienthuc.net.vn,saostar.vn,bongda24h.vn,antt.vn,coiphim.art,ghienphimz.ink,nghenhinvietnam.vn,vn-z.vn##.ads
+kienthuc.net.vn,saostar.vn,bongda24h.vn,antt.vn,coiphim.homes,ghienphimz.ink,nghenhinvietnam.vn,vn-z.vn##.ads
 kinhtedothi.vn##.top-banner-mobile
 laptrinhcanban.com##.ezoic-ad
 lauphimhay.com###ads_preload
@@ -875,8 +875,8 @@ motchillxe.cc##.overlay-1
 motphimchilll.art###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 muare.vn##.admicro_top
-nettruyen16s.com##.ad_info
-nettruyen16s.com##.ads_insert_shop
+nettruyen17s.com##.ad_info
+nettruyen17s.com##.ads_insert_shop
 new.tructiepnba.me##.truct-catfish
 new.tructiepnba.me##.truct-widget
 nguoiduatin.vn##.ndt-ads
@@ -921,12 +921,12 @@ qmanga.art,khotruyen.ac##.gwd-banner-image
 quantrimang.com###adrighttop
 quykhu.com###ad-bottom
 quykhu.com###ad-top
-rakhoizbk.cc###wap_bottombanner
-rakhoizbk.cc##.bookmaker-selector-container
-rakhoizbk.cc##.btn-8xbet
-rakhoizbk.cc##.btn-odds
-rakhoizbk.cc##.footer-banner
-rakhoizbk.cc##.sk_balloon
+rakhoizaj.cc###wap_bottombanner
+rakhoizaj.cc##.bookmaker-selector-container
+rakhoizaj.cc##.btn-8xbet
+rakhoizaj.cc##.btn-odds
+rakhoizaj.cc##.footer-banner
+rakhoizaj.cc##.sk_balloon
 reatimes.vn##div[class^="adv-"]
 rophim10.art##.adserver
 rophim10.art##.mt-3.topics-line.topics-grid.topics-list
@@ -1005,7 +1005,7 @@ tinmoi.vn###pc-top
 tinmoi.vn,docnhanh.vn##.ads-position
 tinnhanhchungkhoan.vn,tienphong.vn##.fyi
 tinxe.vn##.box-bound-midd-middetail.box-bound-midd
-toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.art,ghienphimz.ink##.banner
+toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.homes,ghienphimz.ink##.banner
 truyenaudiocv.org##.col-xs-12>.ads-large
 truyenaudiocv.org##.js-editors-choice-slider.editors-choice-slider>.adsbygoogle
 truyenfull.live###header-ads-full
@@ -1169,7 +1169,7 @@ quykhu.com#@#[class^="div-gpt-ad"]
 /assets/js/vast.js$script
 /get/*?zoneid=$script
 /jwplayer/vast.js$script
-/player/html.php?aid=*&video_id=*&referer=https*xnhau.plus$domain=xnhau.plus
+/player/html.php?aid=*&video_id=*&referer=https*xnhau.ski$domain=xnhau.ski
 /player/vast.js$script
 /wp-content/uploads/*.gif$image,domain=www.hayvn.net|truyennung.net
 ||a.magsrv.com^
@@ -1255,10 +1255,10 @@ quykhu.com#@#[class^="div-gpt-ad"]
 ||www.hentaivnx.com/js/modscript.js$script
 ||www.hentaivnx.com/js/random-click-opener.js$script
 ||xamer.xyz/styles/file/$image
-||xemphimsex9x.com^*.gif$image
+||xemgaigoivl.net^*.gif$image
 ||xfast.sbs/media/$image,domain=fullcliphot.org|fulllivehot.us
 ||xfast.sbs^*.gif$image,domain=clipphot.co
-||xnhau.blog^$media,domain=xnhau.plus
+||xnhau.blog^$media,domain=xnhau.ski
 ||ybs2ffs7v.com^
 ||zr.mezcalumlaut.com^
 !---------- ABPVN Adult Element Hide ---------------
@@ -1290,6 +1290,7 @@ damconuong.help##a[rel="nofollow"]
 fullcliphot.org##div#recent-content:nth-of-type(1)
 fullcliphot.org,fulllivehot.us,clipphot.co##.cashfish
 fullcliphot.org,fulllivehot.us,clipphot.co##.mini-player
+gaigoivl.net,sexmupxinh.net,sexhihi18.me##.xx-ads
 gaingon3d.com###iklan-atas-wrapper
 gamer18.net##.fixed-banner-bottom
 gamer18.net##div[id^="divFLR"]
@@ -1317,7 +1318,6 @@ phim18hd.site##.cash-fish-pc
 phim18hd.site##.preload-pc
 phim18hd.site##.top-mobile-banner
 phim18hd.site##.under-player-pc-banner
-phimsex9x.com,sexmupxinh.net,sexhihi18.me##.xx-ads
 phimsexsuong3x.net,sexhihi18.me,javhdz.sh,laalmirchitakeaway.co.uk##.catfish-bottom
 play.zpic.org##.btm_bar
 play.zpic.org##div.ad-container
@@ -1413,9 +1413,9 @@ xiuren.org###bannerIn
 xiuren.org###exoIMFrame
 xiuren.org###nativeAds_1505931906161
 xiuren.org##div[id^="exo_slider_"]
-xnhau.plus##.fp-ui>div[style]
-xnhau.plus##.sponsor
-xnhau.plus##.spot
+xnhau.ski##.fp-ui>div[style]
+xnhau.ski##.sponsor
+xnhau.ski##.spot
 xnxx.com###ad-header-mobile
 xnxx.com###content-ad-top-zone
 !----------Mobile filter-------------
@@ -1465,7 +1465,7 @@ giovang.baby#%#//scriptlet("json-prune", "0.default_ads_video")
 gocmod.com#%#//scriptlet("abort-current-inline-script", "jQuery", "popup")
 haysexvn.shop#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "adx")
 hentaibox.top#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "popunder")
-hentaibox.top,phimsex9x.com,cliphot69.study,doctruyen3qhub.club,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.stream,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexmupxinh.net,demo.14412882.com,hhtq5.vip,umetruyenz.org,damconuong.help,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,ww6.motphimy.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
+hentaibox.top,gaigoivl.net,cliphot69.study,doctruyen3qhub.club,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.stream,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexmupxinh.net,demo.14412882.com,hhtq5.vip,umetruyenz.org,damconuong.help,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,ww6.motphimy.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
 hh2d.top#%#//scriptlet("abort-current-inline-script", "$", "adblock")
 hhtq.sh###overlay
 hhtq.sh,phimchautinhtri.net#$#html {overflow: auto!important;}
@@ -1544,9 +1544,9 @@ www.saostar.vn#$#header.bg-white {margin-top: 0px !important}
 www.sieutamphim.cloud#%#//scriptlet("abort-on-property-write", "_$_d52e")
 www.toptruyenzone15.com#%#//scriptlet("abort-current-inline-script", "setTimeout", "open")
 xem20.net#%#//scriptlet("json-prune", "props.children.[].props.tvc")
-xemphimsex9x.com#%#//scriptlet("abort-current-inline-script", "window.addEventListener", "Ads")
-xnhau.plus#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "lastPopunderTime")
-xnhau.plus#%#//scriptlet("prevent-addEventListener", "click", "/acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/")
+xemgaigoivl.net#%#//scriptlet("abort-current-inline-script", "window.addEventListener", "Ads")
+xnhau.ski#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "lastPopunderTime")
+xnhau.ski#%#//scriptlet("prevent-addEventListener", "click", "/acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/")
 xnxx-sex-videos.com#%#//scriptlet("abort-current-inline-script", "setTimeout", "window.location")
 xnxx-sex-videos.com#%#//scriptlet("remove-attr", "target|onclick", "a[href^='/video/']")
 znews.vn#%#//scriptlet("abort-on-property-read", "adtimaConfig")
