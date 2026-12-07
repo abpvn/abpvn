@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261207105335475
+! Version: 20261207150224575
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List
-! Last modified: 07 Dec 2026 10:53:35 UTC+7
-! Diff-Path: patches/20261207105335475.patch#abpvn
+! Last modified: 07 Dec 2026 15:02:24 UTC+7
+! Diff-Path: patches/20261207150224575.patch#abpvn
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -159,7 +159,7 @@ $popup,domain=truyenfull.live
 ||img.iketqua.com^*.gif$image
 ||img.lazcdn.com^*.gif$image,domain=tctruyen.org
 ||ipatool.codevn.net/inject-dylib/js/bootstraps.min.js
-||kenhgamez.cc^*.gif
+||kenhgamez.net^*.gif
 ||kenhthethaotv.com/wp-content/plugins/popup-builder/public/js/PopupBuilder.js$script,~third-party
 ||khotruyen.ac/banner_image/$image
 ||kienthuc.net.vn/*.ads
@@ -1240,6 +1240,7 @@ quykhu.com#@#[class^="div-gpt-ad"]
 ||phe69.men^*.gif
 ||phimsexhayvne.com^*.gif$image
 ||phimsexsuong3x.net^*.gif$image
+||phimsexvungchom.com^*.gif$image
 ||qmanga.art/banner_image/$image
 ||qmhv3.lat/api/ads$xmlhttprequest
 ||qpadmalav.in^
@@ -1252,7 +1253,6 @@ quykhu.com#@#[class^="div-gpt-ad"]
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
 ||sexmupxinh.net^*.gif$image,domain=sexmupxinh.net
 ||sexviet88.cam^*.gif
-||sexvietmovies.com^*.gif$image
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
 ||t7cp4fldl.com^
 ||truyensextv.com/anh/$image
@@ -1275,7 +1275,6 @@ quykhu.com#@#[class^="div-gpt-ad"]
 ||zr.mezcalumlaut.com^
 !---------- ABPVN Adult Element Hide ---------------
 18tube.uk##.ads-gated
-3xhd.net,sexmupxinh.net,sexhihi3x.com,sexvietmovies.com##.xx-ads
 ayudasenergia.com###popup-ad-box
 ayudasenergia.com##.banner-ad
 buomtv.guru##._1vguhxv.cosll6e._3yp41v.row-3.lgy>._1lbf8q9
@@ -1333,6 +1332,10 @@ phim18hd.site##.preload-pc
 phim18hd.site##.top-mobile-banner
 phim18hd.site##.under-player-pc-banner
 phimsexsuong3x.net,sexhihi3x.com,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
+phimsexvungchom.com###vl-header-wrapper
+phimsexvungchom.com##.vl-underplayer-wrapper
+phimsexvungchom.com##body {overflow: auto !important}
+phimsexvungchom.com##body>div
 play.zpic.org##.btm_bar
 play.zpic.org##div.ad-container
 pornhub.com###hd-rightColVideoPage>.clearfix
@@ -1360,10 +1363,6 @@ sexmupxinh.net,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
-sexvietmovies.com###vl-header-wrapper
-sexvietmovies.com##.vl-underplayer-wrapper
-sexvietmovies.com##body {overflow: auto !important}
-sexvietmovies.com##body>div
 streamobs.net###AgeModal
 survey-smiles.com###invideo_wrapper
 thefaplive.com###backgroundPopupp
@@ -1436,6 +1435,7 @@ xnhau.sale##.sponsor
 xnhau.sale##.spot
 xnxx.com###ad-header-mobile
 xnxx.com###content-ad-top-zone
+xphimsex.vip,sexmupxinh.net,sexhihi3x.com,phimsexvungchom.com##.xx-ads
 !----------Mobile filter-------------
 ||adash*.m.taobao.com^
 ||adash.man.aliyuncs.com^
