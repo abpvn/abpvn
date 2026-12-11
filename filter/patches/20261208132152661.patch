@@ -1,20 +1,29 @@
-diff name:abpvn lines:112 checksum:d031a90c02
+diff name:abpvn lines:145 checksum:b6b72a51ca
 d2 1
 a2 1
-! Version: 20261211082324872
+! Version: 20261211100226371
 d5 2
 a6 2
-! Last modified: 11 Dec 2026 08:23:24 UTC+7
-! Diff-Path: patches/20261211082324872.patch#abpvn
+! Last modified: 11 Dec 2026 10:02:26 UTC+7
+! Diff-Path: patches/20261211100226371.patch#abpvn
 d53 1
 a53 1
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzd.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
+d87 1
 d105 1
 a105 1
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzd.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
 d114 1
 a114 1
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
+d117 3
+a119 3
+||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
+||coiphim.rest^*.gif$image
+d129 1
+a129 1
+||ghienphim.blog^*.gif$image,domain=coiphim.rest
 d200 1
 d220 1
 a220 1
@@ -27,19 +36,32 @@ a239 3
 ||www.baprangtv.com/2s.m3u8
 ||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
 ||www.bongdalu824.com^*.gif
+a241 1
+||www.zazrakfilm.com^*.gif$image
 d475 1
 d564 1
 d568 1
+d631 2
 d698 2
 a699 2
 chophim.sbs##.p-4.bg-black\/65.justify-center.items-center.flex.z-\[90\].inset-0.fixed
 chophim.sbs##.pointer-events-none.justify-center.flex.z-\[80\].bottom-0.inset-x-0.fixed
+d710 5
+a714 5
+coiphim.rest##li.special.parent
+coiphim.rest,ghienphimz.lat##.ad-floater
+coiphim.rest,ghienphimz.lat##.popunder-link
+coiphim.rest,ghienphimz.lat##.promotion-popup
+coiphim.rest,ghienphimz.lat,subnhanh.plus##.video-ad-layer
 d749 1
 a749 1
 ephoto360.com,thiepmung.com,phimvs.sbs##.ad-container
 d824 1
 a824 1
 ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,www.baprangtv.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
+d829 1
+a829 1
+kienthuc.net.vn,saostar.vn,bongda24h.vn,antt.vn,coiphim.rest,ghienphimz.lat,nghenhinvietnam.vn,vn-z.vn##.ads
 d919 3
 a921 3
 phimvs.sbs###mb-catfish
@@ -47,12 +69,15 @@ phimvs.sbs###pc-catfish
 phimvs.sbs##.popUpBannerBox
 d931 6
 a936 6
-rakhoizzd.cc###wap_bottombanner
-rakhoizzd.cc##.bookmaker-selector-container
-rakhoizzd.cc##.btn-8xbet
-rakhoizzd.cc##.btn-odds
-rakhoizzd.cc##.footer-banner
-rakhoizzd.cc##.sk_balloon
+rakhoizzc.cc###wap_bottombanner
+rakhoizzc.cc##.bookmaker-selector-container
+rakhoizzc.cc##.btn-8xbet
+rakhoizzc.cc##.btn-odds
+rakhoizzc.cc##.footer-banner
+rakhoizzc.cc##.sk_balloon
+d1015 1
+a1015 1
+toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.rest,ghienphimz.lat##.banner
 d1103 8
 a1118 8
 www.baprangtv.com##.BanerTop100
@@ -66,19 +91,25 @@ www.baprangtv.com,vn-motchill.com##.banner-preload
 d1130 1
 a1130 1
 www.toptruyenzone15.com,doctruyen3qhub.co##.advertisement
+a1134 2
+www.zazrakfilm.com###section_553754114
+www.zazrakfilm.com##.section-catfish
 d1186 1
 a1186 1
 ||ads.bizwd.net^$image,domain=safirasansor.com
+d1205 1
 d1209 1
 a1209 1
 ||cruncherpatiencestoreroom.com^$popup,domain=qmhv3.beer
 d1240 1
+a1240 1
+||phimsexvietnhat.net^*.gif$image
 d1242 1
 a1242 1
 ||qmhv3.beer/api/ads$xmlhttprequest
 d1251 1
 a1251 1
-||sexgai3x.net^*.gif$image,domain=sexgai3x.net
+||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
 a1252 1
 ||sexviet88.ink^*.gif$image
 d1259 1
@@ -87,7 +118,9 @@ a1259 1
 d1270 1
 d1275 1
 d1300 2
-d1333 4
+d1332 5
+a1336 1
+phimsexsuong3x.net,sexhihi18.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 d1343 3
 a1345 3
 qmhv3.beer##.global-sticky-ads
@@ -97,8 +130,8 @@ d1359 2
 a1360 4
 safirasansor.com###popup-ad-box
 safirasansor.com##.banner-ad
-sexgai3x.net##.catfix
-sexgai3x.net,sexhihi9x.biz,laalmirchitakeaway.co.uk##.catfish-top
+sexnhanh3x.net##.catfix
+sexnhanh3x.net,sexhihi18.biz,laalmirchitakeaway.co.uk##.catfish-top
 a1363 4
 sexviet88.ink###vl-header-wrapper
 sexviet88.ink##.vl-underplayer-wrapper
@@ -110,24 +143,33 @@ tramphim.sbs##.min-h-screen>.fixed.select-none
 tramphim.sbs##aside.fixed
 tramphim.sbs##main>.fixed
 a1425 1
-xemphimsex.tube,sexgai3x.net,sexhihi9x.biz,sexviet88.ink##.xx-ads
-diff name:abpvn_adguard lines:143 checksum:1ca24b9e39
+xemphimsex.tube,sexnhanh3x.net,sexhihi18.biz,sexviet88.ink##.xx-ads
+diff name:abpvn_adguard lines:178 checksum:f303fdd45a
 d2 1
 a2 1
-! Version: 20261211082324872
+! Version: 20261211100226371
 d5 2
 a6 2
-! Last modified: 11 Dec 2026 08:23:24 UTC+7
-! Diff-Path: patches/20261211082324872.patch#abpvn_adguard
+! Last modified: 11 Dec 2026 10:02:26 UTC+7
+! Diff-Path: patches/20261211100226371.patch#abpvn_adguard
 d51 1
 a51 1
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzd.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
+d84 1
 d102 1
 a102 1
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzd.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
 d111 1
 a111 1
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
+d114 3
+a116 3
+||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
+||coiphim.rest^*.gif$image
+d126 1
+a126 1
+||ghienphim.blog^*.gif$image,domain=coiphim.rest
 d195 1
 d215 1
 a215 1
@@ -140,19 +182,32 @@ a234 3
 ||www.baprangtv.com/2s.m3u8
 ||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
 ||www.bongdalu824.com^*.gif
+a236 1
+||www.zazrakfilm.com^*.gif$image
 d470 1
 d559 1
 d563 1
+d626 2
 d693 2
 a694 2
 chophim.sbs##.p-4.bg-black\/65.justify-center.items-center.flex.z-\[90\].inset-0.fixed
 chophim.sbs##.pointer-events-none.justify-center.flex.z-\[80\].bottom-0.inset-x-0.fixed
+d705 5
+a709 5
+coiphim.rest##li.special.parent
+coiphim.rest,ghienphimz.lat##.ad-floater
+coiphim.rest,ghienphimz.lat##.popunder-link
+coiphim.rest,ghienphimz.lat##.promotion-popup
+coiphim.rest,ghienphimz.lat,subnhanh.plus##.video-ad-layer
 d744 1
 a744 1
 ephoto360.com,thiepmung.com,phimvs.sbs##.ad-container
 d818 1
 a818 1
 ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,www.baprangtv.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
+d823 1
+a823 1
+kienthuc.net.vn,saostar.vn,bongda24h.vn,antt.vn,coiphim.rest,ghienphimz.lat,nghenhinvietnam.vn,vn-z.vn##.ads
 d912 3
 a914 3
 phimvs.sbs###mb-catfish
@@ -160,12 +215,15 @@ phimvs.sbs###pc-catfish
 phimvs.sbs##.popUpBannerBox
 d924 6
 a929 6
-rakhoizzd.cc###wap_bottombanner
-rakhoizzd.cc##.bookmaker-selector-container
-rakhoizzd.cc##.btn-8xbet
-rakhoizzd.cc##.btn-odds
-rakhoizzd.cc##.footer-banner
-rakhoizzd.cc##.sk_balloon
+rakhoizzc.cc###wap_bottombanner
+rakhoizzc.cc##.bookmaker-selector-container
+rakhoizzc.cc##.btn-8xbet
+rakhoizzc.cc##.btn-odds
+rakhoizzc.cc##.footer-banner
+rakhoizzc.cc##.sk_balloon
+d1008 1
+a1008 1
+toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.rest,ghienphimz.lat##.banner
 d1096 8
 a1111 8
 www.baprangtv.com##.BanerTop100
@@ -179,19 +237,25 @@ www.baprangtv.com,vn-motchill.com##.banner-preload
 d1123 1
 a1123 1
 www.toptruyenzone15.com,doctruyen3qhub.co##.advertisement
+a1127 2
+www.zazrakfilm.com###section_553754114
+www.zazrakfilm.com##.section-catfish
 d1177 1
 a1177 1
 ||ads.bizwd.net^$image,domain=safirasansor.com
+d1196 1
 d1200 1
 a1200 1
 ||cruncherpatiencestoreroom.com^$popup,domain=qmhv3.beer
 d1231 1
+a1231 1
+||phimsexvietnhat.net^*.gif$image
 d1233 1
 a1233 1
 ||qmhv3.beer/api/ads$xmlhttprequest
 d1242 1
 a1242 1
-||sexgai3x.net^*.gif$image,domain=sexgai3x.net
+||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
 a1243 1
 ||sexviet88.ink^*.gif$image
 d1250 1
@@ -200,7 +264,9 @@ a1250 1
 d1261 1
 d1266 1
 d1291 2
-d1324 4
+d1323 5
+a1327 1
+phimsexsuong3x.net,sexhihi18.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 d1334 3
 a1336 3
 qmhv3.beer##.global-sticky-ads
@@ -210,8 +276,8 @@ d1350 2
 a1351 4
 safirasansor.com###popup-ad-box
 safirasansor.com##.banner-ad
-sexgai3x.net##.catfix
-sexgai3x.net,sexhihi9x.biz,laalmirchitakeaway.co.uk##.catfish-top
+sexnhanh3x.net##.catfix
+sexnhanh3x.net,sexhihi18.biz,laalmirchitakeaway.co.uk##.catfish-top
 a1354 4
 sexviet88.ink###vl-header-wrapper
 sexviet88.ink##.vl-underplayer-wrapper
@@ -223,17 +289,19 @@ tramphim.sbs##.min-h-screen>.fixed.select-none
 tramphim.sbs##aside.fixed
 tramphim.sbs##main>.fixed
 a1416 1
-xemphimsex.tube,sexgai3x.net,sexhihi9x.biz,sexviet88.ink##.xx-ads
-d1465 1
-a1465 1
+xemphimsex.tube,sexnhanh3x.net,sexhihi18.biz,sexviet88.ink##.xx-ads
+d1465 2
+a1466 1
 cliphubs.com,viet69hayz.club,clipphot.co,sexviet88.ink#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "pop")
 d1468 1
 a1468 1
 freeplayervideo.com,www.sieutamphim.cloud,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.beer,cap3.video,qmh.garden#%#//scriptlet("set-constant", "open", "noopFunc")
 d1474 1
 a1474 1
-hentaibox.top,xemphimsex.tube,cliphot69.garden,doctruyen3qhub.co,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexgai3x.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,www.baprangtv.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
+hentaibox.top,xemphimsex.tube,cliphot69.garden,doctruyen3qhub.co,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexnhanh3x.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,www.baprangtv.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com#%#//scriptlet("abort-current-inline-script", "WebAssembly", "instantiate")
 d1505 1
+a1505 1
+phimsexvietnhat.net#%#//scriptlet("abort-current-inline-script", "window.addEventListener", "Ads")
 d1513 4
 a1516 4
 qmhv3.beer#%#//scriptlet("prevent-addEventListener", "click", "d", "elements", ".art-control-fullscreen")
@@ -242,36 +310,45 @@ qmhv3.beer#%#//scriptlet("prevent-addEventListener", "click", "setTimeout")
 qmhv3.beer#%#//scriptlet("prevent-addEventListener", "fullscreenchange", "e.target")
 d1524 1
 a1524 2
-sexgai3x.net#%#//scriptlet("abort-on-property-read", "Cookies")
+sexnhanh3x.net#%#//scriptlet("abort-on-property-read", "Cookies")
 sexviet88.ink#$#body {overflow: auto!important;}
 d1526 1
 a1526 1
 tophim.xyz#%#//scriptlet("prevent-addEventListener", "click", "pop")
 d1532 1
 a1532 1
-truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimvs.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi9x.biz,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website#%#//scriptlet("abort-on-property-read", "document.cookie")
+truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimvs.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi18.biz,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website#%#//scriptlet("abort-on-property-read", "document.cookie")
 d1536 3
 a1539 3
 www.baprangtv.com#%#//scriptlet("abort-current-inline-script", "document.createElement", "script")
 www.baprangtv.com,javgiga.wordpress.com#%#//scriptlet("abort-on-property-read", "localStorage")
 www.baprangtv.com,trumtruyen.xyz#%#//scriptlet("abort-current-inline-script", "setTimeout", "Aff")
-diff name:abpvn_content_blocker lines:112 checksum:5a4967cac8
+diff name:abpvn_content_blocker lines:145 checksum:cd937a4d04
 d2 1
 a2 1
-! Version: 20261211082324872
+! Version: 20261211100226371
 d5 2
 a6 2
-! Last modified: 11 Dec 2026 08:23:24 UTC+7
-! Diff-Path: patches/20261211082324872.patch#abpvn_content_blocker
+! Last modified: 11 Dec 2026 10:02:26 UTC+7
+! Diff-Path: patches/20261211100226371.patch#abpvn_content_blocker
 d53 1
 a53 1
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzd.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
+d87 1
 d105 1
 a105 1
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzd.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
 d114 1
 a114 1
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
+d117 3
+a119 3
+||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
+||coiphim.rest^*.gif$image
+d129 1
+a129 1
+||ghienphim.blog^*.gif$image,domain=coiphim.rest
 d200 1
 d220 1
 a220 1
@@ -284,19 +361,32 @@ a239 3
 ||www.baprangtv.com/2s.m3u8
 ||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
 ||www.bongdalu824.com^*.gif
+a241 1
+||www.zazrakfilm.com^*.gif$image
 d475 1
 d564 1
 d568 1
+d631 2
 d698 2
 a699 2
 chophim.sbs##.p-4.bg-black\/65.justify-center.items-center.flex.z-\[90\].inset-0.fixed
 chophim.sbs##.pointer-events-none.justify-center.flex.z-\[80\].bottom-0.inset-x-0.fixed
+d710 5
+a714 5
+coiphim.rest##li.special.parent
+coiphim.rest,ghienphimz.lat##.ad-floater
+coiphim.rest,ghienphimz.lat##.popunder-link
+coiphim.rest,ghienphimz.lat##.promotion-popup
+coiphim.rest,ghienphimz.lat,subnhanh.plus##.video-ad-layer
 d749 1
 a749 1
 ephoto360.com,thiepmung.com,phimvs.sbs##.ad-container
 d824 1
 a824 1
 ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,www.baprangtv.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
+d829 1
+a829 1
+kienthuc.net.vn,saostar.vn,bongda24h.vn,antt.vn,coiphim.rest,ghienphimz.lat,nghenhinvietnam.vn,vn-z.vn##.ads
 d919 3
 a921 3
 phimvs.sbs###mb-catfish
@@ -304,12 +394,15 @@ phimvs.sbs###pc-catfish
 phimvs.sbs##.popUpBannerBox
 d931 6
 a936 6
-rakhoizzd.cc###wap_bottombanner
-rakhoizzd.cc##.bookmaker-selector-container
-rakhoizzd.cc##.btn-8xbet
-rakhoizzd.cc##.btn-odds
-rakhoizzd.cc##.footer-banner
-rakhoizzd.cc##.sk_balloon
+rakhoizzc.cc###wap_bottombanner
+rakhoizzc.cc##.bookmaker-selector-container
+rakhoizzc.cc##.btn-8xbet
+rakhoizzc.cc##.btn-odds
+rakhoizzc.cc##.footer-banner
+rakhoizzc.cc##.sk_balloon
+d1015 1
+a1015 1
+toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.rest,ghienphimz.lat##.banner
 d1103 8
 a1118 8
 www.baprangtv.com##.BanerTop100
@@ -323,19 +416,25 @@ www.baprangtv.com,vn-motchill.com##.banner-preload
 d1130 1
 a1130 1
 www.toptruyenzone15.com,doctruyen3qhub.co##.advertisement
+a1134 2
+www.zazrakfilm.com###section_553754114
+www.zazrakfilm.com##.section-catfish
 d1186 1
 a1186 1
 ||ads.bizwd.net^$image,domain=safirasansor.com
+d1205 1
 d1209 1
 a1209 1
 ||cruncherpatiencestoreroom.com^$popup,domain=qmhv3.beer
 d1240 1
+a1240 1
+||phimsexvietnhat.net^*.gif$image
 d1242 1
 a1242 1
 ||qmhv3.beer/api/ads$xmlhttprequest
 d1251 1
 a1251 1
-||sexgai3x.net^*.gif$image,domain=sexgai3x.net
+||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
 a1252 1
 ||sexviet88.ink^*.gif$image
 d1259 1
@@ -344,7 +443,9 @@ a1259 1
 d1270 1
 d1275 1
 d1300 2
-d1333 4
+d1332 5
+a1336 1
+phimsexsuong3x.net,sexhihi18.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 d1343 3
 a1345 3
 qmhv3.beer##.global-sticky-ads
@@ -354,8 +455,8 @@ d1359 2
 a1360 4
 safirasansor.com###popup-ad-box
 safirasansor.com##.banner-ad
-sexgai3x.net##.catfix
-sexgai3x.net,sexhihi9x.biz,laalmirchitakeaway.co.uk##.catfish-top
+sexnhanh3x.net##.catfix
+sexnhanh3x.net,sexhihi18.biz,laalmirchitakeaway.co.uk##.catfish-top
 a1363 4
 sexviet88.ink###vl-header-wrapper
 sexviet88.ink##.vl-underplayer-wrapper
@@ -367,24 +468,33 @@ tramphim.sbs##.min-h-screen>.fixed.select-none
 tramphim.sbs##aside.fixed
 tramphim.sbs##main>.fixed
 a1425 1
-xemphimsex.tube,sexgai3x.net,sexhihi9x.biz,sexviet88.ink##.xx-ads
-diff name:abpvn_noelemhide lines:50 checksum:69565bb442
+xemphimsex.tube,sexnhanh3x.net,sexhihi18.biz,sexviet88.ink##.xx-ads
+diff name:abpvn_noelemhide lines:64 checksum:1d3188d148
 d2 1
 a2 1
-! Version: 20261211082324872
+! Version: 20261211100226371
 d5 2
 a6 2
-! Last modified: 11 Dec 2026 08:23:24 UTC+7
-! Diff-Path: patches/20261211082324872.patch#abpvn_noelemhide
+! Last modified: 11 Dec 2026 10:02:26 UTC+7
+! Diff-Path: patches/20261211100226371.patch#abpvn_noelemhide
 d53 1
 a53 1
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzd.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
+d87 1
 d105 1
 a105 1
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzd.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
 d114 1
 a114 1
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
+d117 3
+a119 3
+||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
+||coiphim.rest^*.gif$image
+d129 1
+a129 1
+||ghienphim.blog^*.gif$image,domain=coiphim.rest
 d200 1
 d220 1
 a220 1
@@ -397,45 +507,59 @@ a239 3
 ||www.baprangtv.com/2s.m3u8
 ||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
 ||www.bongdalu824.com^*.gif
+a241 1
+||www.zazrakfilm.com^*.gif$image
 d475 1
 d564 1
 d568 1
 d616 1
 a616 1
 ||ads.bizwd.net^$image,domain=safirasansor.com
+d635 1
 d639 1
 a639 1
 ||cruncherpatiencestoreroom.com^$popup,domain=qmhv3.beer
 d670 1
+a670 1
+||phimsexvietnhat.net^*.gif$image
 d672 1
 a672 1
 ||qmhv3.beer/api/ads$xmlhttprequest
 d681 1
 a681 1
-||sexgai3x.net^*.gif$image,domain=sexgai3x.net
+||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
 a682 1
 ||sexviet88.ink^*.gif$image
 d689 1
 a689 1
 ||video.s3viphub.shop/uploads/banners$image,domain=qmhv3.beer
 d700 1
-diff name:abpvn_ublock lines:143 checksum:926aba8b04
+diff name:abpvn_ublock lines:178 checksum:390b400090
 d2 1
 a2 1
-! Version: 20261211082324872
+! Version: 20261211100226371
 d5 2
 a6 2
-! Last modified: 11 Dec 2026 08:23:24 UTC+7
-! Diff-Path: patches/20261211082324872.patch#abpvn_ublock
+! Last modified: 11 Dec 2026 10:02:26 UTC+7
+! Diff-Path: patches/20261211100226371.patch#abpvn_ublock
 d51 1
 a51 1
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzd.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
+d85 1
 d103 1
 a103 1
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzd.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
 d112 1
 a112 1
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
+d115 3
+a117 3
+||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
+||coiphim.rest^*.gif$image
+d127 1
+a127 1
+||ghienphim.blog^*.gif$image,domain=coiphim.rest
 d196 1
 d216 1
 a216 1
@@ -448,19 +572,32 @@ a235 3
 ||www.baprangtv.com/2s.m3u8
 ||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
 ||www.bongdalu824.com^*.gif
+a237 1
+||www.zazrakfilm.com^*.gif$image
 d471 1
 d560 1
 d564 1
+d627 2
 d694 2
 a695 2
 chophim.sbs##.p-4.bg-black\/65.justify-center.items-center.flex.z-\[90\].inset-0.fixed
 chophim.sbs##.pointer-events-none.justify-center.flex.z-\[80\].bottom-0.inset-x-0.fixed
+d706 5
+a710 5
+coiphim.rest##li.special.parent
+coiphim.rest,ghienphimz.lat##.ad-floater
+coiphim.rest,ghienphimz.lat##.popunder-link
+coiphim.rest,ghienphimz.lat##.promotion-popup
+coiphim.rest,ghienphimz.lat,subnhanh.plus##.video-ad-layer
 d745 1
 a745 1
 ephoto360.com,thiepmung.com,phimvs.sbs##.ad-container
 d819 1
 a819 1
 ketqua16.net,nghean24h.vn,new.tructiepnba.me,tv.manhvl.com,bongdainfox.tv,www.baprangtv.com,thapcam73.live,thapcam73.life,i2pd.website##a[rel="nofollow"]
+d824 1
+a824 1
+kienthuc.net.vn,saostar.vn,bongda24h.vn,antt.vn,coiphim.rest,ghienphimz.lat,nghenhinvietnam.vn,vn-z.vn##.ads
 d913 3
 a915 3
 phimvs.sbs###mb-catfish
@@ -468,12 +605,15 @@ phimvs.sbs###pc-catfish
 phimvs.sbs##.popUpBannerBox
 d925 6
 a930 6
-rakhoizzd.cc###wap_bottombanner
-rakhoizzd.cc##.bookmaker-selector-container
-rakhoizzd.cc##.btn-8xbet
-rakhoizzd.cc##.btn-odds
-rakhoizzd.cc##.footer-banner
-rakhoizzd.cc##.sk_balloon
+rakhoizzc.cc###wap_bottombanner
+rakhoizzc.cc##.bookmaker-selector-container
+rakhoizzc.cc##.btn-8xbet
+rakhoizzc.cc##.btn-odds
+rakhoizzc.cc##.footer-banner
+rakhoizzc.cc##.sk_balloon
+d1009 1
+a1009 1
+toquoc.vn,baoxaydung.vn,tienphong.vn,taichinhdoanhnghiep.net.vn,coiphim.rest,ghienphimz.lat##.banner
 d1097 8
 a1112 8
 www.baprangtv.com##.BanerTop100
@@ -487,19 +627,25 @@ www.baprangtv.com,vn-motchill.com##.banner-preload
 d1124 1
 a1124 1
 www.toptruyenzone15.com,doctruyen3qhub.co##.advertisement
+a1128 2
+www.zazrakfilm.com###section_553754114
+www.zazrakfilm.com##.section-catfish
 d1178 1
 a1178 1
 ||ads.bizwd.net^$image,domain=safirasansor.com
+d1197 1
 d1201 1
 a1201 1
 ||cruncherpatiencestoreroom.com^$popup,domain=qmhv3.beer
 d1232 1
+a1232 1
+||phimsexvietnhat.net^*.gif$image
 d1234 1
 a1234 1
 ||qmhv3.beer/api/ads$xmlhttprequest
 d1243 1
 a1243 1
-||sexgai3x.net^*.gif$image,domain=sexgai3x.net
+||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
 a1244 1
 ||sexviet88.ink^*.gif$image
 d1251 1
@@ -508,7 +654,9 @@ a1251 1
 d1262 1
 d1267 1
 d1292 2
-d1325 4
+d1324 5
+a1328 1
+phimsexsuong3x.net,sexhihi18.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 d1335 3
 a1337 3
 qmhv3.beer##.global-sticky-ads
@@ -518,8 +666,8 @@ d1351 2
 a1352 4
 safirasansor.com###popup-ad-box
 safirasansor.com##.banner-ad
-sexgai3x.net##.catfix
-sexgai3x.net,sexhihi9x.biz,laalmirchitakeaway.co.uk##.catfish-top
+sexnhanh3x.net##.catfix
+sexnhanh3x.net,sexhihi18.biz,laalmirchitakeaway.co.uk##.catfish-top
 a1355 4
 sexviet88.ink###vl-header-wrapper
 sexviet88.ink##.vl-underplayer-wrapper
@@ -531,17 +679,19 @@ tramphim.sbs##.min-h-screen>.fixed.select-none
 tramphim.sbs##aside.fixed
 tramphim.sbs##main>.fixed
 a1417 1
-xemphimsex.tube,sexgai3x.net,sexhihi9x.biz,sexviet88.ink##.xx-ads
-d1466 1
-a1466 1
+xemphimsex.tube,sexnhanh3x.net,sexhihi18.biz,sexviet88.ink##.xx-ads
+d1466 2
+a1467 1
 cliphubs.com,viet69hayz.club,clipphot.co,sexviet88.ink##+js(acs, document.addEventListener, pop)
 d1469 1
 a1469 1
 freeplayervideo.com,www.sieutamphim.cloud,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.beer,cap3.video,qmh.garden##+js(set, open, noopFunc)
 d1475 1
 a1475 1
-hentaibox.top,xemphimsex.tube,cliphot69.garden,doctruyen3qhub.co,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexgai3x.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,www.baprangtv.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com##+js(acs, WebAssembly, instantiate)
+hentaibox.top,xemphimsex.tube,cliphot69.garden,doctruyen3qhub.co,qmanga.art,hentaivkl.pro,buomtv.guru,truyenvn.sbs,javtiful.com,quatvn.here,phimsexhayvne.com,phim18hd.site,sexviet88.cam,sexnhanh3x.net,demo.14412882.com,hhtq5.vip,damconuong.cafe,truyenqqko.com,phimsexsuong3x.net,sayhentai.cx,lxmanga.top,www.baprangtv.com,www.sieutamphim.cloud,vevocloud.com,ftscontent.com,viet69.be,viet69vn.at,misskon.com,luottruyen22.com##+js(acs, WebAssembly, instantiate)
 d1505 1
+a1505 1
+phimsexvietnhat.net##+js(acs, window.addEventListener, Ads)
 d1512 4
 a1515 4
 qmhv3.beer##+js(aeld, click, d, elements, .art-control-fullscreen)
@@ -550,14 +700,14 @@ qmhv3.beer##+js(aeld, click, setTimeout)
 qmhv3.beer##+js(aeld, fullscreenchange, e.target)
 d1523 1
 a1523 2
-sexgai3x.net##+js(aopr, Cookies)
+sexnhanh3x.net##+js(aopr, Cookies)
 sexviet88.ink##body:style(overflow: auto !important)
 d1525 1
 a1525 1
 tophim.xyz##+js(aeld, click, pop)
 d1531 1
 a1531 1
-truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimvs.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi9x.biz,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website##+js(aopr, document.cookie)
+truyensieuhay.com,animesub.site,quangcaoyenbai.com,phimvs.sbs,thefaplive.com,mv.dailyphimz.com,mv.phimbathu.one,sexhihi18.biz,anime47.best,phimhdc.com,honghotduongpho.vn,comong.info,qmhsex.website##+js(aopr, document.cookie)
 d1535 3
 a1538 3
 www.baprangtv.com##+js(acs, document.createElement, script)
