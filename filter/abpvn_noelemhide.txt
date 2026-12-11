@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261211082322683
+! Version: 20261211100229792
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List
-! Last modified: 11 Dec 2026 08:23:22 UTC+7
-! Diff-Path: patches/20261211082322683.patch#abpvn_noelemhide
+! Last modified: 11 Dec 2026 10:02:29 UTC+7
+! Diff-Path: patches/20261211100229792.patch#abpvn_noelemhide
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -46,7 +46,7 @@ $popup,domain=truyenfull.live
 /core/*$script,domain=gamek.vn|genk.vn|kenh14.vn|cafef.vn|thanhnien.vn
 /disable-devtool.min.js$script
 /giadinhonline.vn/files/qc/*
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzd.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizzc.cc
 /lv/esnk/*$script
 /newchill/*gif$image
 /player/jwplayer-*/vast.js$script
@@ -76,7 +76,6 @@ $popup,domain=truyenfull.live
 ||a.kvp726.com/convertv8/$xmlhttprequest
 ||ads*.autodaily.vn
 ||ads.nghenhinvietnam.vn^$domain=nghenhinvietnam.vn
-||anime.zazrakfilm.com^*.gif$image
 ||animehay17.site/sw.js$script,~third-party
 ||animesub.site^*.gif
 ||animevietsub.zone/ads/$script
@@ -93,7 +92,7 @@ $popup,domain=truyenfull.live
 ||cdn-data.gtvplus.vn/banners/$image,domain=gametv.vn
 ||cdn.giavang.org/images/ads/$image,domain=giavang.org
 ||cdn.lfastcdn.com/2026/04/dzzmi8.gif$image
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzd.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizzc.cc
 ||cdn.monkeydarchive.com/images/banner/$image,domain=monkeyd.net.vn
 ||cdn.upanhlaylink.com^*.gif$image,domain=onflix.lat
 ||cdn.webhoctienganh.com/asset/home/img/banner/$image,domain=webhoctienganh.com
@@ -105,9 +104,9 @@ $popup,domain=truyenfull.live
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
 ||chotlo3s.com^*gif
 ||client.rigelink.com/delivery/$xmlhttprequest
-||coiphim.autos/client_assets/js/dataview/adsview.js$script,~third-party
-||coiphim.autos/client_assets/js/minijumb.js$script,~third-party
-||coiphim.autos^*.gif$image
+||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
+||coiphim.rest^*.gif$image
 ||content.accesstrade.vn/evidence_add_lost/2026/img/upload/1782901020_add_lost_add_lost_tmpkr5r8ybs.png$image
 ||danketoan.com/banner/
 ||doctruyenqq.net/*banner$image
@@ -117,7 +116,7 @@ $popup,domain=truyenfull.live
 ||film4k.pl^*.gif$image,~third-party
 ||forum.idichvuseo.com/images/quang-cao
 ||fundingchoicesmessages.google.com^$third-party
-||ghienphim.blog^*.gif$image,domain=coiphim.autos
+||ghienphim.blog^*.gif$image,domain=coiphim.rest
 ||ghienphimz.lat/client_assets/js/minijumb.js
 ||ghienphimz.lat^*.gif$image
 ||ght.kernh41.com^$script,third-party
@@ -231,6 +230,7 @@ $popup,domain=truyenfull.live
 ||www.bongdalu824.com^*.gif
 ||www.clbgamesvn.com/diendan/popup/popup.js$script,~third-party
 ||www.iosviet.com^$csp=script-src 'self' 'unsafe-inline' http: https:
+||www.zazrakfilm.com^*.gif$image
 ||xahoingaynay.com.vn/upload/$image
 ||xc.1357668.com^$image,domain=www.7mvn666.com
 ||xem20.net^*.gif
@@ -361,7 +361,6 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||cliphot69.garden$csp=script-src 'self' 'unsafe-inline'
 ||cliphot69.garden^*.gif$image
 ||cliphotvn69.com^*.gif$image
-||coiphimsexonline.com^*.gif$image
 ||content.mediacdn.me^*.gif$image
 ||creative.mnaspm.com^
 ||crumpetprankerstench.com/on.js$domain=lxmanga.top,script,rewrite=abp-resource:blank-js
@@ -385,6 +384,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||phe69.men^*.gif
 ||phimsexhayvne.com^*.gif$image
 ||phimsexsuong3x.net^*.gif$image
+||phimsexvietnhat.net^*.gif$image
 ||qmanga.art/banner_image/$image
 ||qmhv3.beer/api/ads$xmlhttprequest
 ||qmhv3.beer/uploads/banners/$image,domain=qmhv3.beer
@@ -394,7 +394,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||sayhentai.cx/storage/images/banner/$image
 ||seccc.jasjas.xyz^
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
-||sexgai3x.net^*.gif$image,domain=sexgai3x.net
+||sexnhanh3x.net^*.gif$image,domain=sexnhanh3x.net
 ||sexviet88.cam^*.gif
 ||sexviet88.ink^*.gif$image
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
