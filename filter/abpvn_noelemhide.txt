@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261213100252961
+! Version: 20261214131726195
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List
-! Last modified: 13 Dec 2026 10:02:52 UTC+7
-! Diff-Path: patches/20261213100252961.patch#abpvn_noelemhide
+! Last modified: 14 Dec 2026 13:17:26 UTC+7
+! Diff-Path: patches/20261214131726195.patch#abpvn_noelemhide
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -46,7 +46,7 @@ $popup,domain=truyenfull.live
 /core/*$script,domain=gamek.vn|genk.vn|kenh14.vn|cafef.vn|thanhnien.vn
 /disable-devtool.min.js$script
 /giadinhonline.vn/files/qc/*
-/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizm.cc
+/i.imgur.com/*.gif$domain=www.baprangtv.com|listnhacai88.com|rakhoizbn.cc
 /lv/esnk/*$script
 /newchill/*gif$image
 /player/jwplayer-*/vast.js$script
@@ -92,7 +92,7 @@ $popup,domain=truyenfull.live
 ||cdn-data.gtvplus.vn/banners/$image,domain=gametv.vn
 ||cdn.giavang.org/images/ads/$image,domain=giavang.org
 ||cdn.lfastcdn.com/2026/04/dzzmi8.gif$image
-||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizm.cc
+||cdn.lfastcdn.com^*.gif$image,domain=bongdainfox.tv|rakhoizbn.cc
 ||cdn.monkeydarchive.com/images/banner/$image,domain=monkeyd.net.vn
 ||cdn.upanhlaylink.com^*.gif$image,domain=onflix.lat
 ||cdn.webhoctienganh.com/asset/home/img/banner/$image,domain=webhoctienganh.com
@@ -104,9 +104,9 @@ $popup,domain=truyenfull.live
 ||chophim.sbs/ads/$media,~third-party,rewrite=abp-resource:blank-mp3
 ||chotlo3s.com^*gif
 ||client.rigelink.com/delivery/$xmlhttprequest
-||coiphim.rest/client_assets/js/dataview/adsview.js$script,~third-party
-||coiphim.rest/client_assets/js/minijumb.js$script,~third-party
-||coiphim.rest^*.gif$image
+||coiphim.boats/client_assets/js/dataview/adsview.js$script,~third-party
+||coiphim.boats/client_assets/js/minijumb.js$script,~third-party
+||coiphim.boats^*.gif$image
 ||content.accesstrade.vn/evidence_add_lost/2026/img/upload/1782901020_add_lost_add_lost_tmpkr5r8ybs.png$image
 ||danketoan.com/banner/
 ||doctruyenqq.net/*banner$image
@@ -116,7 +116,7 @@ $popup,domain=truyenfull.live
 ||film4k.pl^*.gif$image,~third-party
 ||forum.idichvuseo.com/images/quang-cao
 ||fundingchoicesmessages.google.com^$third-party
-||ghienphim.blog^*.gif$image,domain=coiphim.rest
+||ghienphim.blog^*.gif$image,domain=coiphim.boats
 ||ghienphimz.lat/client_assets/js/minijumb.js
 ||ghienphimz.lat^*.gif$image
 ||ght.kernh41.com^$script,third-party
@@ -182,7 +182,7 @@ $popup,domain=truyenfull.live
 ||qthang.net/js/blocker$script,~third-party
 ||quaivatdienanh.com/*banner$image
 ||rophim1.space^*.gif$~third-party
-||rophimz.to^*.gif,~third-party
+||rophimz.id^*.gif,~third-party
 ||run.vn/widget$script,~third-party
 ||s.lazada.vn^$popup,domain=chillphimmoizz.org
 ||server.zmedia.vn/static/$script
@@ -227,7 +227,7 @@ $popup,domain=truyenfull.live
 ||wikicv.org/static/js/adx/$script
 ||www.baprangtv.com/2s.m3u8
 ||www.baprangtv.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprangtv.com
-||www.bongdalu824.com^*.gif
+||www.bongdalu825.com^*.gif
 ||www.clbgamesvn.com/diendan/popup/popup.js$script,~third-party
 ||www.iosviet.com^$csp=script-src 'self' 'unsafe-inline' http: https:
 ||www.zazrakfilm.com^*.gif$image
@@ -370,11 +370,11 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||gamer18.net^*.gif$image
 ||hentaivn.show/banner_image/$image
 ||hhkungfu.us^*.gif$image,domain=x.chinav.sex|x.phimsexvn1.co.uk
-||i.ibb.co^*.gif$image,domain=sex.javnong.cc
+||i.ibb.co^*.gif$image,domain=viet69z.top
 ||i.imgur.com^$image,domain=phim18hd.site|xamvn.help
 ||i.imgur.com^*.gif$image,domain=x.chinav.sex|quatvn.here
 ||img.congdongmassage.com/banner/$image,domain=congdongmassage.com
-||javhdz.shop/js/ads-javhd.js$script,~third-party
+||javhdz.to/js/ads-javhd.js$script,~third-party
 ||javtopxx2.com^*.gif$image
 ||jf.nairydeices.com/rXAp4JBa7jNUt/114370$domain=lxmanga.top,rewrite=abp-resource:blank-js
 ||laalmirchitakeaway.co.uk^*.gif
@@ -394,7 +394,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 ||sayhentai.cx/storage/images/banner/$image
 ||seccc.jasjas.xyz^
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
-||sexmupxinh.pro^*.gif$image,domain=sexmupxinh.pro
+||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
 ||sexviet88.cam^*.gif
 ||sexviet88.ink^*.gif$image
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
