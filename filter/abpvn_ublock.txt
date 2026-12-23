@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261223141612971
+! Version: 20261223153718448
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List | Ublock Origin
-! Last modified: 23 Dec 2026 14:16:12 UTC+7
-! Diff-Path: patches/20261223141612971.patch#abpvn_ublock
+! Last modified: 23 Dec 2026 15:37:18 UTC+7
+! Diff-Path: patches/20261223153718448.patch#abpvn_ublock
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -18,7 +18,6 @@
 ! Forum: https://voz.vn/t/official-abpvn-bo-loc-quang-cao-cho-nguoi-viet-bao-cao-quang-cao-giai-dap-thac-mac.867616/
 ! Report new issue on github: https://github.com/abpvn/abpvn/issues/new
 ! ---------- Generic Blocking Rules ----------
-! 22 thg 10, 2026 https://film4k.net
 .com/bn.js$third-party
 .com/cpc/$script
 .com/on.js$third-party,domain=~streamc.xyz
@@ -1446,7 +1445,6 @@ xnxx.com###content-ad-top-zone
 ||rayjump.com^
 ||mintegral.net^
 ||mtgglobals.com^
- phimmoihd.shop##+js(set-session-storage-item, preroll-played, 1)
 ! ---------Rule only for uBlock Origin------
 18tube.uk##+js(acs, document.addEventListener, ads)
 a.kvp726.com##+js(m3u-prune, /#EXT-X-DISCONTINUITY(.|\n){1,500}#EXT-X-DISCONTINUITY/gm, index.m3u8)
@@ -1501,6 +1499,7 @@ onflix.lat##+js(aeld, click, fast_link)
 opensubtitles.com##div[class*="download-ready"]:style(display:block!important)
 opensubtitles.com##div[id^="clock_"]
 phimchautinhtri.net##.popmake-overlay
+phimmoihd.shop##+js(set-session-storage-item, preroll-played, 1)
 phimsexgai.blog##+js(acs, window.addEventListener, Ads)
 plcdn.xyz##+js(aopr, ads)
 plcdn.xyz##+js(aopr, adsPlayer)
