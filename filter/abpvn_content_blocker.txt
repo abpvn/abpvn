@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261223135221120
+! Version: 20261223141335706
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List | Content Blocker
-! Last modified: 23 Dec 2026 13:52:21 UTC+7
-! Diff-Path: patches/20261223135221120.patch#abpvn_content_blocker
+! Last modified: 23 Dec 2026 14:13:35 UTC+7
+! Diff-Path: patches/20261223141335706.patch#abpvn_content_blocker
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -82,6 +82,7 @@ $popup,domain=truyenfull.live
 ||123nhadatviet.net/Media/CK/banners/
 ||2banh.vn/images/banners/
 ||a.kvp726.com/convertv8/$xmlhttprequest
+||aarems.org^$rewrite=abp-resource:blank-js,domain=film4k.net
 ||ads*.autodaily.vn
 ||ads.nghenhinvietnam.vn^$domain=nghenhinvietnam.vn
 ||animehay18.site/ad_banner/$image
@@ -91,6 +92,7 @@ $popup,domain=truyenfull.live
 ||api.anime3s.com/i9bet.php$xmlhttprequest,~third-party
 ||api.anime3s.com^*.gif$image,domain=animesub.site
 ||api.mamphim.site^*.gif$domain=mamphim.space
+||bancadeltempoidea.org^$rewrite=abp-resource:blank-js,domain=film4k.net
 ||baomoi.com$csp=script-src data: blob: * 'self' 'unsafe-inline'
 ||baonga.com/FileUpload/Images/*banner
 ||bf.333xbet.com^$media,domain=film4k.net|film4k.pl
@@ -596,7 +598,6 @@ $popup,domain=truyenfull.live
 ##.aanetwork-ads-box
 ##.ad-popup
 ##.ad-sidebar
-##.ad-slot
 ##.adWidget
 ##.ad_location
 ##.ads-banner
@@ -748,6 +749,7 @@ eva.vn##.banrpstn
 fhd-01.cctvsignal.xyz##.banner-player
 fhd-01.cctvsignal.xyz##.bet-button-player
 file.gocmod.com##div.ad
+film4k.net##a[data-dpad-skip]
 film4k.net,film4k.pl##.unit-bar
 film4k.net,film4k.pl##.unit-fish
 film4k.net,film4k.pl##.unit-sheet
@@ -1146,9 +1148,10 @@ znews.vn##.znews-banner
 znews.vn,tech.zingnews.vn###Zingnews_SiteHeader
 ~cafef.vn##[id^="adm-slot"]
 ~dl.thuthuatjb.com##.adsbygoogle[data-ad-slot]
+~film4k.net##.ad-slot
 ~livescore.com,~msn.com,~dm.de,~medium.com##.qc
 ~vnexpress.net##.banner-bottom
-~www.vnjpclub.com##.ad-banner
+~www.vnjpclub.com,film4k.net##.ad-banner
 !---------------ABPVN White List--------------------
 @@/wp-content/plugins/advanced-ads/admin/assets/js/advertisement.js$script,~third-party
 @@||4.bp.blogspot.com/-Faf4F4bEgfs/X6bgItBh8RI/AAAAAAAADr4/TI07qDfVYWk4cPdNAj8Mn5Q_yVzuG2cJgCK4BGAYYCw/s1600/gvnvh18.png$image,domain=www.gvnvh18z.com
