@@ -1,11 +1,11 @@
-diff name:abpvn lines:190 checksum:5fe86e9f78
+diff name:abpvn lines:206 checksum:aa027a03f7
 d2 1
 a2 1
-! Version: 20261231163817604
+! Version: 20270101134755287
 d5 2
 a6 2
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn
 d21 1
 d53 1
 a53 1
@@ -54,6 +54,12 @@ a243 3
 ||www.baprang5.com/2s.m3u8
 ||www.baprang5.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprang5.com
 ||www.bongdalu827.com^*.gif
+d404 1
+a404 1
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
+a468 1
+||labadena.com^
+d603 1
 d675 5
 d708 5
 a712 5
@@ -129,6 +135,8 @@ www.bongdanet.co##div[id^="ads_banner_bdn"]
 d1125 1
 a1125 1
 www.sieutamphim.xyz###scriptDiv
+a1150 1
+~f4splay.vip##.ads-banner
 d1154 1
 a1154 1
 ~www.vnjpclub.com,~film4k.net##.ad-banner
@@ -137,6 +145,8 @@ a1158 1
 d1184 1
 a1184 1
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
+a1186 1
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 d1189 1
 a1189 1
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -154,7 +164,7 @@ a1244 1
 d1253 1
 a1253 2
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 d1255 1
 a1262 1
 ||whitetrafsa.com^$domain=sextb.net
@@ -171,10 +181,16 @@ qmhv3.cfd##.header>app-banner
 qmhv3.cfd##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 d1345 2
 d1355 3
-a1357 3
+a1357 4
+ryderjet.com,audinifer.com,hanerix.com,hglink.to,vibuxer.com##body>div[style*="position:fixed"]
 sexmupxinh.cc##.catfix
 sexmupxinh.cc,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhay.net,sexmupxinh.cc,sexhihi3x.com##.xx-ads
+a1358 4
+sextb.net##.ad-card-free.ad-card.movie-card.tray-item
+sextb.net##.ap-ad
+sextb.net##.play-ad-sell
+sextb.net##.play-side-ads
 d1361 4
 d1374 3
 a1376 3
@@ -189,14 +205,14 @@ a1434 3
 xnhau.tax##.fp-ui>div[style]
 xnhau.tax##.sponsor
 xnhau.tax##.spot
-diff name:abpvn_adguard lines:230 checksum:581f5751d3
+diff name:abpvn_adguard lines:246 checksum:bed60c1573
 d2 1
 a2 1
-! Version: 20261231163817604
+! Version: 20270101134755287
 d5 2
 a6 2
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn_adguard
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn_adguard
 d21 1
 d51 1
 a51 1
@@ -245,6 +261,12 @@ a238 3
 ||www.baprang5.com/2s.m3u8
 ||www.baprang5.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprang5.com
 ||www.bongdalu827.com^*.gif
+d399 1
+a399 1
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
+a463 1
+||labadena.com^
+d598 1
 d670 5
 d703 5
 a707 5
@@ -320,6 +342,8 @@ www.bongdanet.co##div[id^="ads_banner_bdn"]
 d1118 1
 a1118 1
 www.sieutamphim.xyz###scriptDiv
+a1143 1
+~f4splay.vip##.ads-banner
 d1147 1
 a1147 1
 ~www.vnjpclub.com,~film4k.net##.ad-banner
@@ -328,6 +352,8 @@ a1151 1
 d1175 1
 a1175 1
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
+a1177 1
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 d1180 1
 a1180 1
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -345,7 +371,7 @@ a1235 1
 d1244 1
 a1244 2
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 d1246 1
 a1253 1
 ||whitetrafsa.com^$domain=sextb.net
@@ -362,10 +388,16 @@ qmhv3.cfd##.header>app-banner
 qmhv3.cfd##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 d1336 2
 d1346 3
-a1348 3
+a1348 4
+ryderjet.com,audinifer.com,hanerix.com,hglink.to,vibuxer.com##body>div[style*="position:fixed"]
 sexmupxinh.cc##.catfix
 sexmupxinh.cc,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhay.net,sexmupxinh.cc,sexhihi3x.com##.xx-ads
+a1349 4
+sextb.net##.ad-card-free.ad-card.movie-card.tray-item
+sextb.net##.ap-ad
+sextb.net##.play-ad-sell
+sextb.net##.play-side-ads
 d1352 4
 d1365 3
 a1367 3
@@ -385,7 +417,7 @@ a1466 1
 cliphubs.com,viet69hayz.club,clipphot.co#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "pop")
 d1468 1
 a1468 1
-freeplayervideo.com,www.sieutamphim.xyz,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.cfd,cap3.video,qmh.garden#%#//scriptlet("set-constant", "open", "noopFunc")
+freeplayervideo.com,www.sieutamphim.xyz,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.cfd,cap3.video,qmh.garden,f4splay.vip#%#//scriptlet("set-constant", "open", "noopFunc")
 d1470 1
 a1470 1
 giovang.click#%#//scriptlet("json-prune", "0.default_ads_video")
@@ -420,14 +452,14 @@ d1552 2
 a1553 2
 xnhau.tax#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "lastPopunderTime")
 xnhau.tax#%#//scriptlet("prevent-addEventListener", "click", "/acquirecardedsullen|POPUNDER_INTERVAL|lastPopunderTime/")
-diff name:abpvn_content_blocker lines:190 checksum:9d749796c4
+diff name:abpvn_content_blocker lines:206 checksum:da6655d3f9
 d2 1
 a2 1
-! Version: 20261231163817604
+! Version: 20270101134755287
 d5 2
 a6 2
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn_content_blocker
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn_content_blocker
 d21 1
 d53 1
 a53 1
@@ -476,6 +508,12 @@ a243 3
 ||www.baprang5.com/2s.m3u8
 ||www.baprang5.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprang5.com
 ||www.bongdalu827.com^*.gif
+d404 1
+a404 1
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
+a468 1
+||labadena.com^
+d603 1
 d675 5
 d708 5
 a712 5
@@ -551,6 +589,8 @@ www.bongdanet.co##div[id^="ads_banner_bdn"]
 d1125 1
 a1125 1
 www.sieutamphim.xyz###scriptDiv
+a1150 1
+~f4splay.vip##.ads-banner
 d1154 1
 a1154 1
 ~www.vnjpclub.com,~film4k.net##.ad-banner
@@ -559,6 +599,8 @@ a1158 1
 d1184 1
 a1184 1
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
+a1186 1
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 d1189 1
 a1189 1
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -576,7 +618,7 @@ a1244 1
 d1253 1
 a1253 2
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 d1255 1
 a1262 1
 ||whitetrafsa.com^$domain=sextb.net
@@ -593,10 +635,16 @@ qmhv3.cfd##.header>app-banner
 qmhv3.cfd##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 d1345 2
 d1355 3
-a1357 3
+a1357 4
+ryderjet.com,audinifer.com,hanerix.com,hglink.to,vibuxer.com##body>div[style*="position:fixed"]
 sexmupxinh.cc##.catfix
 sexmupxinh.cc,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhay.net,sexmupxinh.cc,sexhihi3x.com##.xx-ads
+a1358 4
+sextb.net##.ad-card-free.ad-card.movie-card.tray-item
+sextb.net##.ap-ad
+sextb.net##.play-ad-sell
+sextb.net##.play-side-ads
 d1361 4
 d1374 3
 a1376 3
@@ -611,14 +659,14 @@ a1434 3
 xnhau.tax##.fp-ui>div[style]
 xnhau.tax##.sponsor
 xnhau.tax##.spot
-diff name:abpvn_noelemhide lines:81 checksum:721db709d2
+diff name:abpvn_noelemhide lines:88 checksum:af2c5f1504
 d2 1
 a2 1
-! Version: 20261231163817604
+! Version: 20270101134755287
 d5 2
 a6 2
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn_noelemhide
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn_noelemhide
 d21 1
 d53 1
 a53 1
@@ -667,11 +715,18 @@ a243 3
 ||www.baprang5.com/2s.m3u8
 ||www.baprang5.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprang5.com
 ||www.bongdalu827.com^*.gif
+d404 1
+a404 1
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
+a468 1
+||labadena.com^
 a591 1
 @@||js.aiservice.vn/rec/thanhnien_web_boxtest_4.js$domain=thanhnien.vn
 d612 1
 a612 1
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
+a614 1
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 d617 1
 a617 1
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -689,18 +744,18 @@ a672 1
 d681 1
 a681 2
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 d683 1
 a690 1
 ||whitetrafsa.com^$domain=sextb.net
-diff name:abpvn_ublock lines:233 checksum:5e45f299ca
+diff name:abpvn_ublock lines:249 checksum:6e786a4e7b
 d2 1
 a2 1
-! Version: 20261231163817604
+! Version: 20270101134755287
 d5 2
 a6 2
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn_ublock
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn_ublock
 d21 1
 d51 1
 a51 1
@@ -749,6 +804,12 @@ a239 3
 ||www.baprang5.com/2s.m3u8
 ||www.baprang5.com/3s.m3u8$rewrite=abp-resource:blank-mp3,domain=www.baprang5.com
 ||www.bongdalu827.com^*.gif
+d400 1
+a400 1
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
+a464 1
+||labadena.com^
+d599 1
 d671 5
 d704 5
 a708 5
@@ -824,6 +885,8 @@ www.bongdanet.co##div[id^="ads_banner_bdn"]
 d1119 1
 a1119 1
 www.sieutamphim.xyz###scriptDiv
+a1144 1
+~f4splay.vip##.ads-banner
 d1148 1
 a1148 1
 ~www.vnjpclub.com,~film4k.net##.ad-banner
@@ -832,6 +895,8 @@ a1152 1
 d1176 1
 a1176 1
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
+a1178 1
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 d1181 1
 a1181 1
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -849,7 +914,7 @@ a1236 1
 d1245 1
 a1245 2
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 d1247 1
 a1254 1
 ||whitetrafsa.com^$domain=sextb.net
@@ -866,10 +931,16 @@ qmhv3.cfd##.header>app-banner
 qmhv3.cfd##.p-4.justify-center.items-center.flex.backdrop-blur-sm.bg-black\/80.z-\[9999\].inset-0.fixed
 d1337 2
 d1347 3
-a1349 3
+a1349 4
+ryderjet.com,audinifer.com,hanerix.com,hglink.to,vibuxer.com##body>div[style*="position:fixed"]
 sexmupxinh.cc##.catfix
 sexmupxinh.cc,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhay.net,sexmupxinh.cc,sexhihi3x.com##.xx-ads
+a1350 4
+sextb.net##.ad-card-free.ad-card.movie-card.tray-item
+sextb.net##.ap-ad
+sextb.net##.play-ad-sell
+sextb.net##.play-side-ads
 d1353 4
 d1366 3
 a1368 3
@@ -890,7 +961,7 @@ a1467 1
 cliphubs.com,viet69hayz.club,clipphot.co##+js(acs, document.addEventListener, pop)
 d1469 1
 a1469 1
-freeplayervideo.com,www.sieutamphim.xyz,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.cfd,cap3.video,qmh.garden##+js(set, open, noopFunc)
+freeplayervideo.com,www.sieutamphim.xyz,player-cdn.com,playhydrax.com,hopphim.online,streamc.xyz,qmhv3.cfd,cap3.video,qmh.garden,f4splay.vip##+js(set, open, noopFunc)
 d1471 1
 a1471 1
 giovang.click##+js(json-prune, 0.default_ads_video)

@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261231163817604
+! Version: 20270101134755287
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn_noelemhide
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn_noelemhide
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -399,7 +399,7 @@ $popup,domain=truyenfull.live
 ||do67etikr7pwz.cloudfront.net^
 ||doctrinekettleworsening.com^
 ||dodgyfactoidprecut.com^
-||doubleclick.net^$domain=~lumionvietnam.com
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
 ||drda5yf9kgz5p.cloudfront.net^
 ||driverhugoverblown.com^
 ||ds.recrampwiped.com^
@@ -464,6 +464,7 @@ $popup,domain=truyenfull.live
 ||jsc.adskeeper.com^
 ||jsc.yodimedia.com^
 ||jwx.com^
+||labadena.com^
 ||lby2kd27c.com^
 ||lijit.com^$third-party
 ||liveadexchanger.com^$third-party
@@ -611,6 +612,7 @@ $popup,domain=truyenfull.live
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
 /player/vast.js$script
 /wp-content/uploads/*.gif$image,domain=www.hayvn.net|truyennung.net
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 ||a.magsrv.com^
 ||ad.twinrdengine.com^
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -679,7 +681,7 @@ $popup,domain=truyenfull.live
 ||seccc.jasjas.xyz^
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 ||sexviet88.cam^*.gif
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
 ||t7cp4fldl.com^

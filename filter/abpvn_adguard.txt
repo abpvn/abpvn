@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261231163817604
+! Version: 20270101134755287
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List | AdGuard
-! Last modified: 31 Dec 2026 16:38:17 UTC+7
-! Diff-Path: patches/20261231163817604.patch#abpvn_adguard
+! Last modified: 01 Jan 2027 13:47:55 UTC+7
+! Diff-Path: patches/20270101134755287.patch#abpvn_adguard
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -394,7 +394,7 @@
 ||do67etikr7pwz.cloudfront.net^
 ||doctrinekettleworsening.com^
 ||dodgyfactoidprecut.com^
-||doubleclick.net^$domain=~lumionvietnam.com
+||doubleclick.net^$domain=~lumionvietnam.com|~f4splay.vip
 ||drda5yf9kgz5p.cloudfront.net^
 ||driverhugoverblown.com^
 ||ds.recrampwiped.com^
@@ -459,6 +459,7 @@
 ||jsc.adskeeper.com^
 ||jsc.yodimedia.com^
 ||jwx.com^
+||labadena.com^
 ||lby2kd27c.com^
 ||lijit.com^$third-party
 ||liveadexchanger.com^$third-party
@@ -593,7 +594,6 @@
 ##.ad-sidebar
 ##.adWidget
 ##.ad_location
-##.ads-banner
 ##.banner-ads
 ##.bottom-adv
 ##.close-ads
@@ -1139,6 +1139,7 @@ znews.vn##.znews-banner
 znews.vn,tech.zingnews.vn###Zingnews_SiteHeader
 ~cafef.vn##[id^="adm-slot"]
 ~dl.thuthuatjb.com##.adsbygoogle[data-ad-slot]
+~f4splay.vip##.ads-banner
 ~film4k.net##.ad-slot
 ~livescore.com,~msn.com,~dm.de,~medium.com##.qc
 ~vnexpress.net##.banner-bottom
@@ -1174,6 +1175,7 @@ quykhu.com#@#[class^="div-gpt-ad"]
 /player/html.php?aid=*&video_id=*&referer=https*xnhau.tax$domain=xnhau.tax
 /player/vast.js$script
 /wp-content/uploads/*.gif$image,domain=www.hayvn.net|truyennung.net
+||48cedn5k.xyz^$rewrite=abp-resource:blank-js,domain=sextb.net
 ||a.magsrv.com^
 ||ad.twinrdengine.com^
 ||ads.bizwd.net^$image,domain=hotelgovindpuram.com
@@ -1242,7 +1244,7 @@ quykhu.com#@#[class^="div-gpt-ad"]
 ||seccc.jasjas.xyz^
 ||sexdiaryx.to$csp=script-src 'self' 'unsafe-eval'
 ||sexmupxinh.cc^*.gif$image,domain=sexmupxinh.cc
-||sextb.net/js/popup.js/$script,~third-party
+||sextb.net/js/popup.js/$script,rewrite=abp-resource:blank-js,~third-party
 ||sexviet88.cam^*.gif
 ||sharelink.me/images/*.gif$domain=sexviet69.cc
 ||t7cp4fldl.com^
@@ -1344,10 +1346,15 @@ rphang.phd##.samCarousel.samAlignCenter.samCodeUnit
 rphang.phd##.topmobileads
 rphang.phd##body>.samCodeUnit
 rphang.phd,x.phimsexvn1.co.uk##.samVideoOverlay
+ryderjet.com,audinifer.com,hanerix.com,hglink.to,vibuxer.com##body>div[style*="position:fixed"]
 sexmupxinh.cc##.catfix
 sexmupxinh.cc,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhay.net,sexmupxinh.cc,sexhihi3x.com##.xx-ads
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
+sextb.net##.ad-card-free.ad-card.movie-card.tray-item
+sextb.net##.ap-ad
+sextb.net##.play-ad-sell
+sextb.net##.play-side-ads
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
 streamobs.net###AgeModal
@@ -1462,7 +1469,7 @@ cap3.video,qmh.garden#%#//scriptlet("abort-on-property-read", "sessionStorage")
 chotlo3s.com#$##header {margin-top: 0!important}
 cliphubs.com,viet69hayz.club,clipphot.co#%#//scriptlet("abort-current-inline-script", "document.addEventListener", "pop")
 freeplayervideo.com,abysscdn.com,player-cdn.com,playhydrax.com#%#//scriptlet("abort-current-inline-script", "document.getElementById", "openPop")
-freeplayervideo.com,www.sieutamphim.xyz,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.cfd,cap3.video,qmh.garden#%#//scriptlet("set-constant", "open", "noopFunc")
+freeplayervideo.com,www.sieutamphim.xyz,player-cdn.com,hopphim.online,streamc.xyz,qmhv3.cfd,cap3.video,qmh.garden,f4splay.vip#%#//scriptlet("set-constant", "open", "noopFunc")
 giavang.net#%#//scriptlet("prevent-fetch", "method:HEAD")
 giovang.click#%#//scriptlet("json-prune", "0.default_ads_video")
 gocmod.com#%#//scriptlet("abort-current-inline-script", "jQuery", "popup")
